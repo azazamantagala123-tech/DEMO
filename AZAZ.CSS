@@ -1,0 +1,208 @@
+.one1 {
+    margin-left: 30%;
+    width: 30%;
+    height: 40px;
+    border-radius: 60px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.bg {
+    display: flex;
+    background-color: rgb(240, 228, 228);
+    height: 40px;
+
+}
+
+.bg1 {
+    margin-left: 20px;
+
+}
+
+.hight {
+    width: 35px;
+    height: 35px;
+    margin-top: 10px;
+}
+
+.color {
+    color: blue;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.material-icons {
+    display: inline;
+    margin-left: 50%;
+    margin-top: 5px;
+    color: blue;
+}
+
+.hight1 {
+    margin-top: 10px;
+
+}
+
+.box {
+    display: flex;
+    width: 1px;
+    height: 20px;
+    background: #979696;
+    margin-top: 8px;
+    margin-left: 5px;
+}
+
+.icon-box {
+    display: flex;
+}
+
+.icon {
+    display: flex;
+    margin-left: 800px;
+    margin-top: -40px;
+}
+
+.icon1 {
+    display: flex;
+    margin-left: 82%;
+    margin-top: -50px;
+}
+
+.hight {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #3005f0;
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: #3005f0;
+
+}
+body{
+    background-color: #fcfcfa;
+}
+
+.form {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    
+}
+
+#search-box {
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 350px;
+    height: 35px;
+    transition: all 0.3 ease;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+.left{
+    margin-left: 400px;
+    margin-top: -50px;
+    display: flex;
+    gap:90px;
+}
+.sigh{
+    display: flex;
+    margin-left: 40%;
+    margin-top: -35px;
+}
+.sigh1{
+        display: flex;
+        margin-top: 6px;
+        gap: 10px;
+}
+.card{
+    display: flex;
+    margin-left:6px;
+}
+.img{
+    width: 97%;
+    height: 650px;
+    margin-left: 30px;
+    border-radius: 20px;
+}
+.smart{
+    color: #007bff;
+}
+.box9{
+    width: 280px;
+    height: 2px;
+    background-color: #3005f0;
+    margin-bottom: 40px;
+
+}
+.boxleft{
+    margin-left: 40px;
+    margin-top: 70px;
+}
+.onlyimg{
+    display: flex;
+    border-radius:20px;
+    width:240px;
+    height: 250px;
+    margin-left: 20px; 
+}
+.img6{
+    
+    background-color:rgb(237, 232, 224) ;
+    width: 200px;
+    height: 200px;
+    margin-left:50px;
+    border-radius: 50%;
+}
+.smallmobilepng{
+    width: 150px;
+    height: 150px;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.tag{
+    margin-left: 65px;
+    margin-top: 35px;
+}
+.icon-box1{
+    display: flex;
+    gap: 40px;
+}
+.phone12{
+    border-radius: 20px;
+    width: 30%;
+    height: 250px;
+    gap: 30px;
+}
+.line5{
+    margin-top: -40px;
+    margin-bottom: 50px;
+}
+.line6{
+    text-align: right;
+}
+.viewall1{
+    display: flex;
+    gap: 70%;
+}
+.view{
+
+}
+.viewall{
+    display: flex;
+    gap: 78%;
+}
